@@ -72,5 +72,6 @@ notebooks/  src/  tests/  data/  outputs/  reports/figures/  docs/
 
 ## Author
 
-KIRUTHIKA K
+kiruthika kuppusamy
+
 
