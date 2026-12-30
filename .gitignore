@@ -1,0 +1,17 @@
+# data: never commit the recordings or the log sheet
+data/*
+!data/README.md
+*.wav
+*.zip
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# secrets and system files
+.env
+.DS_Store
+Thumbs.db

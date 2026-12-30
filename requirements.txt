@@ -1,0 +1,8 @@
+# Tested with Python 3.12
+numpy==2.5.4
+pandas==3.0.6
+matplotlib==3.11.2
+scikit-learn==1.9.1
+# to run the notebook from the command line
+nbconvert
+ipykernel
